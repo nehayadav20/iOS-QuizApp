@@ -1,0 +1,609 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EA2902332E26E09400B6C7B1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2902322E26E09400B6C7B1 /* AppDelegate.swift */; };
+		EA2902352E26E09400B6C7B1 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2902342E26E09400B6C7B1 /* SceneDelegate.swift */; };
+		EA2902372E26E09400B6C7B1 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2902362E26E09400B6C7B1 /* ViewController.swift */; };
+		EA29023A2E26E09400B6C7B1 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = EA2902392E26E09400B6C7B1 /* Base */; };
+		EA29023C2E26E09500B6C7B1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EA29023B2E26E09500B6C7B1 /* Assets.xcassets */; };
+		EA2902472E27872600B6C7B1 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2902462E27872600B6C7B1 /* LoginView.swift */; };
+		EA8A64C82E2AE42600991DDD /* QuizScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EA8A64C72E2AE42600991DDD /* QuizScreen.storyboard */; };
+		EA8A64CC2E2AE5D500991DDD /* QuizController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA8A64CB2E2AE5D500991DDD /* QuizController.swift */; };
+		EA8A64CE2E2AF3BB00991DDD /* ScoreCard.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EA8A64CD2E2AF3BB00991DDD /* ScoreCard.storyboard */; };
+		EA8A64D42E2C12AC00991DDD /* ScoreCardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA8A64D32E2C12AC00991DDD /* ScoreCardController.swift */; };
+		EA8A64DA2E2C257C00991DDD /* HomePage.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EA8A64D92E2C257C00991DDD /* HomePage.storyboard */; };
+		EA8A64DC2E2C259600991DDD /* HomePageController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA8A64DB2E2C259600991DDD /* HomePageController.swift */; };
+		EA8A64DF2E2C3C7400991DDD /* CleverTapLocation in Frameworks */ = {isa = PBXBuildFile; productRef = EA8A64DE2E2C3C7400991DDD /* CleverTapLocation */; };
+		EA8A64E12E2C3C7400991DDD /* CleverTapSDK in Frameworks */ = {isa = PBXBuildFile; productRef = EA8A64E02E2C3C7400991DDD /* CleverTapSDK */; };
+		EA8A64E42E2CDDCA00991DDD /* SDWebImage.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EA8A64E32E2CDDCA00991DDD /* SDWebImage.framework */; };
+		EA8A64EE2E2D3A5600991DDD /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA8A64ED2E2D3A5600991DDD /* NotificationService.swift */; };
+		EA8A64F22E2D3A5600991DDD /* NSE.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = EA8A64EB2E2D3A5600991DDD /* NSE.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		EA8BF67C2E278A8100EABFED /* LoginPage.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EA8BF67B2E278A8100EABFED /* LoginPage.storyboard */; };
+		EACEA48D2E380CCC00793D85 /* SignUpController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EACEA48C2E380CCC00793D85 /* SignUpController.swift */; };
+		EACEA48F2E380D1200793D85 /* SignUpPage.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EACEA48E2E380D1200793D85 /* SignUpPage.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EA8A64F02E2D3A5600991DDD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EA2902272E26E09400B6C7B1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EA8A64EA2E2D3A5600991DDD;
+			remoteInfo = NSE;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EA8A64F32E2D3A5600991DDD /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				EA8A64F22E2D3A5600991DDD /* NSE.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		EA29022F2E26E09400B6C7B1 /* QuizApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuizApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA2902322E26E09400B6C7B1 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		EA2902342E26E09400B6C7B1 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		EA2902362E26E09400B6C7B1 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		EA2902392E26E09400B6C7B1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		EA29023B2E26E09500B6C7B1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EA2902402E26E09500B6C7B1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EA2902462E27872600B6C7B1 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		EA8A64C72E2AE42600991DDD /* QuizScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = QuizScreen.storyboard; sourceTree = "<group>"; };
+		EA8A64CB2E2AE5D500991DDD /* QuizController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizController.swift; sourceTree = "<group>"; };
+		EA8A64CD2E2AF3BB00991DDD /* ScoreCard.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = ScoreCard.storyboard; sourceTree = "<group>"; };
+		EA8A64D32E2C12AC00991DDD /* ScoreCardController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreCardController.swift; sourceTree = "<group>"; };
+		EA8A64D92E2C257C00991DDD /* HomePage.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = HomePage.storyboard; sourceTree = "<group>"; };
+		EA8A64DB2E2C259600991DDD /* HomePageController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageController.swift; sourceTree = "<group>"; };
+		EA8A64E32E2CDDCA00991DDD /* SDWebImage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = SDWebImage.framework; sourceTree = "<group>"; };
+		EA8A64EB2E2D3A5600991DDD /* NSE.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NSE.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA8A64ED2E2D3A5600991DDD /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		EA8A64EF2E2D3A5600991DDD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EA8A64F72E2D3BAA00991DDD /* QuizApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QuizApp.entitlements; sourceTree = "<group>"; };
+		EA8BF67B2E278A8100EABFED /* LoginPage.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LoginPage.storyboard; sourceTree = "<group>"; };
+		EACEA48C2E380CCC00793D85 /* SignUpController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpController.swift; sourceTree = "<group>"; };
+		EACEA48E2E380D1200793D85 /* SignUpPage.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = SignUpPage.storyboard; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EA29022C2E26E09400B6C7B1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA8A64E12E2C3C7400991DDD /* CleverTapSDK in Frameworks */,
+				EA8A64E42E2CDDCA00991DDD /* SDWebImage.framework in Frameworks */,
+				EA8A64DF2E2C3C7400991DDD /* CleverTapLocation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA8A64E82E2D3A5600991DDD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EA2902262E26E09400B6C7B1 = {
+			isa = PBXGroup;
+			children = (
+				EA2902312E26E09400B6C7B1 /* QuizApp */,
+				EA8A64EC2E2D3A5600991DDD /* NSE */,
+				EA2902302E26E09400B6C7B1 /* Products */,
+				EA8A64E22E2C40C200991DDD /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		EA2902302E26E09400B6C7B1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EA29022F2E26E09400B6C7B1 /* QuizApp.app */,
+				EA8A64EB2E2D3A5600991DDD /* NSE.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EA2902312E26E09400B6C7B1 /* QuizApp */ = {
+			isa = PBXGroup;
+			children = (
+				EA8A64F72E2D3BAA00991DDD /* QuizApp.entitlements */,
+				EA2902322E26E09400B6C7B1 /* AppDelegate.swift */,
+				EA2902342E26E09400B6C7B1 /* SceneDelegate.swift */,
+				EA2902362E26E09400B6C7B1 /* ViewController.swift */,
+				EA2902462E27872600B6C7B1 /* LoginView.swift */,
+				EACEA48C2E380CCC00793D85 /* SignUpController.swift */,
+				EA8A64DB2E2C259600991DDD /* HomePageController.swift */,
+				EA8A64CB2E2AE5D500991DDD /* QuizController.swift */,
+				EA8A64D32E2C12AC00991DDD /* ScoreCardController.swift */,
+				EA2902382E26E09400B6C7B1 /* Main.storyboard */,
+				EA8BF67B2E278A8100EABFED /* LoginPage.storyboard */,
+				EACEA48E2E380D1200793D85 /* SignUpPage.storyboard */,
+				EA8A64D92E2C257C00991DDD /* HomePage.storyboard */,
+				EA8A64C72E2AE42600991DDD /* QuizScreen.storyboard */,
+				EA8A64CD2E2AF3BB00991DDD /* ScoreCard.storyboard */,
+				EA29023B2E26E09500B6C7B1 /* Assets.xcassets */,
+				EA2902402E26E09500B6C7B1 /* Info.plist */,
+			);
+			path = QuizApp;
+			sourceTree = "<group>";
+		};
+		EA8A64E22E2C40C200991DDD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EA8A64E32E2CDDCA00991DDD /* SDWebImage.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		EA8A64EC2E2D3A5600991DDD /* NSE */ = {
+			isa = PBXGroup;
+			children = (
+				EA8A64ED2E2D3A5600991DDD /* NotificationService.swift */,
+				EA8A64EF2E2D3A5600991DDD /* Info.plist */,
+			);
+			path = NSE;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EA29022E2E26E09400B6C7B1 /* QuizApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA2902432E26E09500B6C7B1 /* Build configuration list for PBXNativeTarget "QuizApp" */;
+			buildPhases = (
+				EA29022B2E26E09400B6C7B1 /* Sources */,
+				EA29022C2E26E09400B6C7B1 /* Frameworks */,
+				EA29022D2E26E09400B6C7B1 /* Resources */,
+				EA8A64F32E2D3A5600991DDD /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA8A64F12E2D3A5600991DDD /* PBXTargetDependency */,
+			);
+			name = QuizApp;
+			packageProductDependencies = (
+				EA8A64DE2E2C3C7400991DDD /* CleverTapLocation */,
+				EA8A64E02E2C3C7400991DDD /* CleverTapSDK */,
+			);
+			productName = QuizApp;
+			productReference = EA29022F2E26E09400B6C7B1 /* QuizApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EA8A64EA2E2D3A5600991DDD /* NSE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA8A64F62E2D3A5600991DDD /* Build configuration list for PBXNativeTarget "NSE" */;
+			buildPhases = (
+				EA8A64E72E2D3A5600991DDD /* Sources */,
+				EA8A64E82E2D3A5600991DDD /* Frameworks */,
+				EA8A64E92E2D3A5600991DDD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NSE;
+			productName = NSE;
+			productReference = EA8A64EB2E2D3A5600991DDD /* NSE.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EA2902272E26E09400B6C7B1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					EA29022E2E26E09400B6C7B1 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					EA8A64EA2E2D3A5600991DDD = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = EA29022A2E26E09400B6C7B1 /* Build configuration list for PBXProject "QuizApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EA2902262E26E09400B6C7B1;
+			packageReferences = (
+				EA8A64DD2E2C3C7400991DDD /* XCRemoteSwiftPackageReference "clevertap-ios-sdk" */,
+			);
+			productRefGroup = EA2902302E26E09400B6C7B1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EA29022E2E26E09400B6C7B1 /* QuizApp */,
+				EA8A64EA2E2D3A5600991DDD /* NSE */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EA29022D2E26E09400B6C7B1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA29023C2E26E09500B6C7B1 /* Assets.xcassets in Resources */,
+				EA8A64CE2E2AF3BB00991DDD /* ScoreCard.storyboard in Resources */,
+				EA8A64DA2E2C257C00991DDD /* HomePage.storyboard in Resources */,
+				EA8A64C82E2AE42600991DDD /* QuizScreen.storyboard in Resources */,
+				EA8BF67C2E278A8100EABFED /* LoginPage.storyboard in Resources */,
+				EACEA48F2E380D1200793D85 /* SignUpPage.storyboard in Resources */,
+				EA29023A2E26E09400B6C7B1 /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA8A64E92E2D3A5600991DDD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EA29022B2E26E09400B6C7B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA2902372E26E09400B6C7B1 /* ViewController.swift in Sources */,
+				EA8A64DC2E2C259600991DDD /* HomePageController.swift in Sources */,
+				EA2902332E26E09400B6C7B1 /* AppDelegate.swift in Sources */,
+				EACEA48D2E380CCC00793D85 /* SignUpController.swift in Sources */,
+				EA8A64CC2E2AE5D500991DDD /* QuizController.swift in Sources */,
+				EA2902472E27872600B6C7B1 /* LoginView.swift in Sources */,
+				EA8A64D42E2C12AC00991DDD /* ScoreCardController.swift in Sources */,
+				EA2902352E26E09400B6C7B1 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA8A64E72E2D3A5600991DDD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA8A64EE2E2D3A5600991DDD /* NotificationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EA8A64F12E2D3A5600991DDD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EA8A64EA2E2D3A5600991DDD /* NSE */;
+			targetProxy = EA8A64F02E2D3A5600991DDD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		EA2902382E26E09400B6C7B1 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EA2902392E26E09400B6C7B1 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		EA2902412E26E09500B6C7B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EA2902422E26E09500B6C7B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EA2902442E26E09500B6C7B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = QuizApp/QuizApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7XM67G79YA;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QuizApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clevertap.csdemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EA2902452E26E09500B6C7B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = QuizApp/QuizApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7XM67G79YA;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QuizApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clevertap.csdemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EA8A64F42E2D3A5600991DDD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7XM67G79YA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NSE/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NSE;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clevertap.csdemo.NSE;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EA8A64F52E2D3A5600991DDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7XM67G79YA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NSE/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NSE;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clevertap.csdemo.NSE;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EA29022A2E26E09400B6C7B1 /* Build configuration list for PBXProject "QuizApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA2902412E26E09500B6C7B1 /* Debug */,
+				EA2902422E26E09500B6C7B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA2902432E26E09500B6C7B1 /* Build configuration list for PBXNativeTarget "QuizApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA2902442E26E09500B6C7B1 /* Debug */,
+				EA2902452E26E09500B6C7B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA8A64F62E2D3A5600991DDD /* Build configuration list for PBXNativeTarget "NSE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA8A64F42E2D3A5600991DDD /* Debug */,
+				EA8A64F52E2D3A5600991DDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EA8A64DD2E2C3C7400991DDD /* XCRemoteSwiftPackageReference "clevertap-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/CleverTap/clevertap-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.3.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EA8A64DE2E2C3C7400991DDD /* CleverTapLocation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA8A64DD2E2C3C7400991DDD /* XCRemoteSwiftPackageReference "clevertap-ios-sdk" */;
+			productName = CleverTapLocation;
+		};
+		EA8A64E02E2C3C7400991DDD /* CleverTapSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA8A64DD2E2C3C7400991DDD /* XCRemoteSwiftPackageReference "clevertap-ios-sdk" */;
+			productName = CleverTapSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = EA2902272E26E09400B6C7B1 /* Project object */;
+}

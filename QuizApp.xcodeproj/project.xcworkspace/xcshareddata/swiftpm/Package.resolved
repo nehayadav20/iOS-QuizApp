@@ -1,0 +1,15 @@
+{
+  "originHash" : "44515a6ece5ffd7cbc13853af1613ec3b039781af46916f4e2d0bddda999556a",
+  "pins" : [
+    {
+      "identity" : "clevertap-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/CleverTap/clevertap-ios-sdk",
+      "state" : {
+        "revision" : "6b659a2a4bc39a5fb6abcee55d8f558fb50ee180",
+        "version" : "7.3.1"
+      }
+    }
+  ],
+  "version" : 3
+}
